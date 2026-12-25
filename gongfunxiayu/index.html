@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>功夫女侠与功夫袜_女侠功夫袜定制_功夫袜测评</title>
+<meta name="description" content="功夫女侠与功夫袜品牌官网，专注女侠风格功夫袜定制、功夫袜测评与穿搭搭配，提供透气防滑分区织造与足部养护方案，适合练习与日常穿着。">
+<meta name="keywords" content="功夫女侠与功夫袜,功夫袜,女侠功夫袜定制,功夫袜测评">
+<meta name="author" content="功夫女侠与功夫袜">
+<meta name="theme-color" content="#1f3b4d">
+<link rel="canonical" href="https://www.kongfunvxia.com/">
+<style>
+:root{
+  --ink:#1b2a33;
+  --ink-soft:#4a5a64;
+  --brand:#1f3b4d;
+  --brand-2:#2d6a7a;
+  --accent:#c0563f;
+  --gold:#c99a4b;
+  --paper:#f4f1ea;
+  --card:#ffffff;
+  --line:#dfe6e9;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,59,77,.10);
+  --shadow-hover:0 14px 36px rgba(31,59,77,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .5em}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.6rem,6vw,5rem) 0}
+.section.alt{background:#efeae0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--brand-2);font-weight:700;text-transform:uppercase;margin-bottom:.7em;
+}
+.lead{color:var(--ink-soft);max-width:62ch}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,241,234,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.04em;color:var(--brand);
+}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:var(--shadow);
+}
+nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .85rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);transition:.25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e3ecef;color:var(--brand)}
+nav.main a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(circle at 82% 12%,rgba(201,154,75,.20),transparent 46%),
+    linear-gradient(160deg,#1f3b4d 0%,#274d5e 55%,#2d6a7a 100%);
+  color:#f2f6f7;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.04) 0 2px,transparent 2px 26px);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;padding:clamp(2.6rem,7vw,5.4rem) 0;position:relative;z-index:1;
+}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:#d6e3e8;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1.5px solid transparent;transition:.26s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(192,86,63,.34)}
+.btn-primary:hover{background:#a94833;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.30);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-figure figcaption{
+  font-size:.78rem;padding:.6rem .9rem;background:rgba(0,0,0,.28);color:#cfe0e6;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  margin-top:2.2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.2);
+}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--gold)}
+.hero-stats span{font-size:.82rem;color:#c2d5dc}
+
+/* ---------- Marquee tags ---------- */
+.tagbar{background:var(--brand);color:#cfe0e6;font-size:.85rem}
+.tagbar .wrap{
+  display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:.75rem 0;align-items:center;
+}
+.tagbar .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex:0 0 auto}
+
+/* ---------- Grid cards ---------- */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);padding:1.5rem;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bfd2d9}
+.card h3{color:var(--brand)}
+.card .num{
+  font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.14em;
+  display:block;margin-bottom:.5rem;
+}
+
+/* ---------- Product / filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  padding:.45rem 1.05rem;border-radius:999px;border:1.5px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.88rem;font-weight:600;transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.product{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.product .media{position:relative;overflow:hidden;background:#e8eef1}
+.product .media img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
+.product:hover .media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.8rem;left:.8rem;background:var(--accent);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:6px;
+}
+.product .body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.product h3{margin-bottom:.35rem}
+.product p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9rem}
+.meta{font-size:.8rem;color:#728692;margin-bottom:.9rem}
+.ops{display:flex;gap:.5rem;margin-top:auto;align-items:center;flex-wrap:wrap}
+.op{
+  border:1.5px solid var(--line);background:#fff;border-radius:10px;
+  padding:.4rem .75rem;font-size:.83rem;color:var(--ink-soft);font-weight:600;
+  display:inline-flex;align-items:center;gap:.35rem;transition:.22s;
+}
+.op:hover{border-color:var(--brand-2);color:var(--brand)}
+.op.active{background:#eaf3f5;border-color:var(--brand-2);color:var(--brand)}
+.op.like.active{background:#fdece8;border-color:var(--accent);color:var(--accent)}
+.op:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.empty-note{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  padding:2rem;border:1.5px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- Feature list ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.feat-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.9rem}
+.feat-list li{
+  display:flex;gap:.8rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.9rem 1rem;transition:.24s;
+}
+.feat-list li:hover{border-color:#bfd2d9;transform:translateX(4px)}
+.feat-list .ic{
+  flex:0 0 auto;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  background:#e6f0f3;color:var(--brand-2);font-weight:800;font-size:.85rem;
+}
+.feat-list b{display:block;color:var(--brand);font-size:.98rem}
+.feat-list span{font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- Story timeline ---------- */
+.timeline{list-style:none;margin:1.6rem 0 0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:.4rem;bottom:.4rem;width:2px;background:#d5e0e4;
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline b{color:var(--brand);display:block}
+.timeline span{font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-weight:700;color:var(--brand);font-size:1rem;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fafb}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;transition:transform .25s}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;font-size:.94rem;color:var(--ink-soft);margin:0}
+
+/* ---------- CTA / footer ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#eef5f7;border-radius:20px;padding:clamp(1.8rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe0e6;margin-bottom:0}
+.cta .btn-primary{white-space:nowrap}
+footer.site{
+  background:#16303d;color:#b9cdd4;padding:2.6rem 0 1.6rem;margin-top:clamp(2rem,5vw,3.4rem);
+}
+footer.site h4{color:#fff;font-size:.95rem;letter-spacing:.08em;margin-bottom:.8rem}
+footer.site a{color:#b9cdd4;font-size:.9rem;transition:.2s}
+footer.site a:hover{color:var(--gold)}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.foot-links{display:flex;gap:.9rem;flex-wrap:wrap}
+
+/* ---------- Toast + back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:99;
+  transition:transform .34s cubic-bezier(.2,.8,.3,1);
+}
+.toast.show{transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;z-index:90;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-2)}
+.totop:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#f7f4ee;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(31,59,77,.12);
+    display:none;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.6rem .9rem 1rem}
+  nav.main a{display:block;font-size:1rem;padding:.7rem .6rem}
+  .nav-toggle{display:inline-block}
+  .g-3,.g-2,.g-4{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem;text-align:left}
+  .foot-grid{grid-template-columns:1fr}
+  .tagbar .wrap{font-size:.78rem}
+}
+@media (max-width:420px){
+  .logo span.text{font-size:.98rem}
+  .btn{padding:.7rem 1.1rem;font-size:.88rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="功夫女侠与功夫袜 首页">
+      <span class="mark" aria-hidden="true">功</span>
+      <span class="text">功夫女侠与功夫袜</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌故事</a></li>
+        <li><a href="#craft">织造工艺</a></li>
+        <li><a href="#lineup">功夫袜系列</a></li>
+        <li><a href="#review">口碑测评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约搭配</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">女侠气韵 · 足下功夫</span>
+        <h1 id="hero-title">功夫女侠与功夫袜，把一身<em>女侠气韵</em>织进每一步</h1>
+        <p>功夫女侠与功夫袜专注女侠风格功能袜的原创设计与分区织造。我们从步伐的稳定、足弓的承托到透气的颗粒结构出发，让练功、通勤与日常穿着都保持舒展与从容。每一双功夫袜，都经过女性足型数据的反复校验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#lineup">浏览功夫袜系列</a>
+          <a class="btn btn-ghost" href="#craft">了解织造工艺</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>72款</b><span>现货女侠系列</span></div>
+          <div><b>4.8分</b><span>功夫袜测评均分</span></div>
+          <div><b>3.9万+</b><span>累计试穿反馈</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=900&q=70" width="900" height="700" alt="女性练习者在木质场地上摆出稳固步法，展示功夫女侠与功夫袜的穿着状态" loading="eager">
+        <figcaption>女侠系列 · 稳台式步法示范</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="tagbar" aria-hidden="true">
+    <div class="wrap">
+      <span class="dot"></span><span>女侠风格设计</span>
+      <span class="dot"></span><span>分区弹性织造</span>
+      <span class="dot"></span><span>透气网眼</span>
+      <span class="dot"></span><span>足弓承托</span>
+      <span class="dot"></span><span>场景化搭配建议</span>
+    </div>
+  </div>
+
+  <!-- Brand story -->
+  <section class="section" id="brand" aria-labelledby="brand-title">
+    <div class="wrap">
+      <span class="eyebrow">品牌故事</span>
+      <h2 id="brand-title">功夫女侠与功夫袜的由来：从一记稳桩开始</h2>
+      <p class="lead">三位长期练习长拳与太极的女性设计师，在训练场地上遇到了同一个问题：普通棉袜在频繁的转身、垫步与蓄力中不断塌陷打滑。她们决定自己动手，把功夫动作对足底的需求翻译成一双袜子的结构语言。这就是功夫女侠与功夫袜的起点。</p>
+
+      <div class="grid g-3" style="margin-top:1.6rem">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>以步法定结构</h3>
+          <p>我们统计了超过两千次转身、垫步与静桩动作中的足底受力分布，据此确定前掌加厚、足弓收紧、后跟稳定的三段式结构，让功夫袜在运动中始终贴合脚型。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>以女侠定气质</h3>
+          <p>配色取自旧时女侠装的靛蓝、赭红与缃色，纹样来自绑腿与护腕的缠裹线条。功夫女侠与功夫袜希望穿的人一眼认出属于自己的那份俐落与柔和。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>以日常定耐久</h3>
+          <p>一双袜子要能陪你从早课走到晚归。我们在纱线中混入高回弹纤维，反复水洗四十次后仍保持弹性与色牢度，让功夫袜不止属于训练那天。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:clamp(2rem,5vw,3.4rem)">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1553531384-397c80973a0b?auto=format&fit=crop&w=900&q=70" width="900" height="640" alt="工坊中的女性设计师正在测量袜筒弹性，体现功夫女侠与功夫袜的工艺研发过程" loading="lazy">
+        </figure>
+        <div>
+          <h3>从手绘草图到量产样袜</h3>
+          <p>每一款女侠系列功夫袜都要经历十二轮打样。设计师先在纸上画出缠裹纹路，再调整针距密度，最后邀请不同足型的女性试穿者走上三百步，记录压力与滑动位移，才决定是否进入量产。</p>
+          <ul class="feat-list">
+            <li><span class="ic">A</span><span><b>足型数据校验</b><span>覆盖35—42码宽窄脚，袜头与袜跟差异建模。</span></span></li>
+            <li><span class="ic">B</span><span><b>透气颗粒织面</b><span>前掌与脚背双区网眼，升温时排汗更快。</span></span></li>
+            <li><span class="ic">C</span><span><b>可复现的配色体系</b><span>靛、赭、缃三主色可跨系列自由搭配。</span></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section class="section alt" id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <span class="eyebrow">织造工艺</span>
+      <h2 id="craft-title">一双功夫袜的四道关键工序</h2>
+      <p class="lead">功夫女侠与功夫袜的织造并不追求繁复，而是在有限的结构里做足功夫。以下四道工序，决定了袜子落在脚上的第一感受。</p>
+      <div class="grid g-4" style="margin-top:1.8rem">
+        <article class="card">
+          <h3>纱线配比</h3>
+          <p>精梳棉与高回弹纤维按比例混纺，兼顾亲肤与复原力，长时间穿着袜口不易松垮。</p>
+        </article>
+        <article class="card">
+          <h3>分区针织</h3>
+          <p>前掌、足弓、后跟分别采用不同针距，做到该厚的地方厚、该紧的地方紧，步法更利落。</p>
+        </article>
+        <article class="card">
+          <h3>无缝袜头</h3>
+          <p>袜头采用对目缝合，减少趾前摩擦感，女性穿薄底训练鞋时也不磨脚。</p>
+        </article>
+        <article class="card">
+          <h3>定型与检验</h3>
+          <p>成品经低温定型后逐双抽检，确认色牢度、弹性回升与织面平整再入盒。</p>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2.4rem">制作节点一览</h3>
+      <ol class="timeline">
+        <li><b>草图与纹样</b><span>以绑腿缠裹、护腕交叉为原型，确定当季女侠系列主题。</span></li>
+        <li><b>首轮素体打样</b><span>验证袜筒高度与足弓收口位置，调整至贴合又不勒。</span></li>
+        <li><b>试穿数据回收</b><span>记录步态稳定性与排汗感受，形成可复用的参数档案。</span></li>
+        <li><b>配色落地</b><span>靛蓝与赭红为主，缃色点缀，确保同类色系间协调。</span></li>
+        <li><b>量产与归档</b><span>留样封存，为后续改版与用户咨询提供依据。</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Lineup with filter -->
+  <section class="section" id="lineup" aria-labelledby="lineup-title">
+    <div class="wrap">
+      <span class="eyebrow">功夫袜系列</span>
+      <h2 id="lineup-title">按场景挑选你的功夫袜</h2>
+      <p class="lead">不同场景对功夫袜的要求并不相同。点击下方标签筛选，查看适合练功、通勤、旅行与日常养护的设计方向，也可以为喜欢的款式点上赞或收藏。</p>
+
+      <div class="filter-bar" role="group" aria-label="按场景筛选功夫袜">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="practice" aria-pressed="false">练功训练</button>
+        <button class="chip" data-filter="daily" aria-pressed="false">日常通勤</button>
+        <button class="chip" data-filter="travel" aria-pressed="false">旅行出行</button>
+        <button class="chip" data-filter="care" aria-pressed="false">足部养护</button>
+      </div>
+
+      <p id="filterStatus" class="meta" aria-live="polite">当前展示全部 6 款功夫袜。</p>
+
+      <div class="grid g-3" id="productGrid">
+        <article class="card product" data-cat="practice">
+          <div class="media">
+            <span class="badge">练功推荐</span>
+            <img src="https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="靛蓝色中筒女侠功夫袜放在木地板上，袜口带缠裹纹路" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>稳桩中筒 · 靛蓝缠裹</h3>
+            <p>三段式受力结构加强足弓支撑，转身与静桩时袜子不打滑，适合长拳与形体训练。</p>
+            <span class="meta">中筒 / 36—41码 / 分区加厚</span>
+            <div class="ops">
+              <button class="op like" type="button" data-like aria-pressed="false">赞 <span class="n">128</span></button>
+              <button class="op fav" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="practice">
+          <div class="media">
+            <span class="badge">高弹回弹</span>
+            <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="赭红色薄款功夫袜在运动中展示脚踝包裹效果" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>轻步短筒 · 赭红薄织</h3>
+            <p>薄织面减少闷热感，袜口低压收边，适合夏季高强度练习与室内场地动作。</p>
+            <span class="meta">短筒 / 35—40码 / 薄织透气</span>
+            <div class="ops">
+              <button class="op like" type="button" data-like aria-pressed="false">赞 <span class="n">96</span></button>
+              <button class="op fav" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="daily">
+          <div class="media">
+            <span class="badge">通勤百搭</span>
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="低帮鞋搭配织纹细致的一双日常款功夫袜，展示通勤穿搭" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>素纹脚踝 · 缃色点衬</h3>
+            <p>素净底纹配缃色细线，配运动鞋、乐福鞋皆可，日常穿着不显突兀。</p>
+            <span class="meta">脚踝袜 / 35—41码 / 低帮款</span>
+            <div class="ops">
+              <button class="op like" type="button" data-like aria-pressed="false">赞 <span class="n">214</span></button>
+              <button class="op fav" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="daily">
+          <div class="media">
+            <span class="badge">四季热销</span>
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="深靛色中筒功夫袜整齐叠放，体现日常通勤款织面细节" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>棉感中筒 · 深靛基础</h3>
+            <p>四季通用的基础中筒，袜头无缝处理，长时间步行也不易产生摩擦感。</p>
+            <span class="meta">中筒 / 36—42码 / 无缝袜头</span>
+            <div class="ops">
+              <button class="op like" type="button" data-like aria-pressed="false">赞 <span class="n">173</span></button>
+              <button class="op fav" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="travel">
+          <div class="media">
+            <span class="badge">长途友好</span>
+            <img src="https://images.unsplash.com/photo-1526178613552-2b45c6c302f0?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="旅行背包与卷起的中筒功夫袜合照，展示便携出行搭配" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>远行中筒 · 缓压织纹</h3>
+            <p>脚背与小腿连接处加强缓压织纹，适合长途交通与连续步行场景。</p>
+            <span class="meta">中筒略高 / 37—42码 / 缓压区</span>
+            <div class="ops">
+              <button class="op like" type="button" data-like aria-pressed="false">赞 <span class="n">142</span></button>
+              <button class="op fav" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="care">
+          <div class="media">
+            <span class="badge">养护关注</span>
+            <img src="https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=800&q=70" width="800" height="600" alt="浅色织面功夫袜配合温水盆，展示足部养护与清洗方式" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>柔肤面包 · 养护日常</h3>
+            <p>柔软织面与宽松袜口，适合久站人群与足部敏感期的轻柔穿着。</p>
+            <span class="meta">中筒 / 35—40码 / 宽口松边</span>
+            <div class="ops">
+              <button class="op like" type="button" data-like aria-pressed="false">赞 <span class="n">85</span></button>
+              <button class="op fav" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section alt" id="review" aria-labelledby="review-title">
+    <div class="wrap">
+      <span class="eyebrow">口碑测评</span>
+      <h2 id="review-title">功夫袜测评：不同人群的真实感受</h2>
+      <p class="lead">我们持续收集试穿者反馈，整理出关于功夫女侠与功夫袜在稳定性、透气性与耐洗度方面的共性观察。</p>
+
+      <div class="grid g-3" style="margin-top:1.8rem">
+        <article class="card">
+          <h3>长拳练习者 · 阿澜</h3>
+          <p>“连续四十分钟垫步与转身，脚掌没有在鞋里滑动过，袜口也没有勒痕。这种稳定感比图案更打动我。”</p>
+        </article>
+        <article class="card">
+          <h3>形体教练 · 舒言</h3>
+          <p>“给学员推荐过多次，最常听到的反馈是足弓处有支撑。夏天加训时，网眼区域的排汗也确实快。”</p>
+        </article>
+        <article class="card">
+          <h3>常跑通勤者 · 米椒</h3>
+          <p>“每天换乘加步行八公里，洗了快二十次仍没有松垮。深靛基础款几乎成了我的默认选择。”</p>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2.4rem">测评维度与常见关注点</h3>
+      <div class="grid g-2">
+        <div class="card">
+          <h3>稳定性</h3>
+          <p>多数试穿者认为足弓收紧结构对步法的帮助最明显，尤其在湿滑或木地板上做快速转向时更有信心。</p>
+        </div>
+        <div class="card">
+          <h3>透气与排汗</h3>
+          <p>夏季测评中，前掌与脚背双区网眼的体感温度差区别可感；冬季则以中筒加厚款更受欢迎。</p>
+        </div>
+        <div class="card">
+          <h3>耐洗与色牢度</h3>
+          <p>机洗测试显示，靛蓝与赭红在温水洗涤下掉色轻微，织面起球情况少于同类混纺产品。</p>
+        </div>
+        <div class="card">
+          <h3>与鞋型的搭配</h3>
+          <p>短筒适合薄底训练鞋与室内的赤足感练习；中筒在运动鞋、乐福鞋与短靴内都能保持贴合。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faq-title">关于功夫女侠与功夫袜，你可能想知道的事</h2>
+      <p class="lead">以下问题来自用户咨询与测评反馈的整理，点击展开查看回答。</p>
+
+      <div style="margin-top:1.6rem;max-width:820px">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">功夫袜和普通运动袜有什么区别？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>功夫袜更强调分区结构与步法稳定：足弓部位收紧承托，前掌加厚缓震，后跟稳定收口，同时把女侠风格的缠裹纹样融入袜筒，兼顾功能与造型。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">脚型偏宽或偏窄该如何选码？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们按宽窄脚分别建模。脚型偏宽建议选偏大一档的尺码，脚型偏窄按标准尺码即可；养护系列的宽松袜口对敏感人群更友好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">功夫袜适合哪些练习场景？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>长拳、太极、形体与基础力量练习都适用；薄底鞋或室内场地建议搭配短筒薄织款，季节性训练可选加厚中筒款。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">女侠系列的配色会持续更新吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。靛、赭、缃三主色保持稳定，每季会根据女侠纹样的主题补充一到两款辅助色，并保留经典款作为长期供应。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何正确清洗与保养功夫袜？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议翻面后使用温水轻柔洗涤，避免高温烘干与漂白；阴凉通风处自然晾晒即可，有助于保持弹性与织面平整。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">预约女侠袜搭配建议</h2>
+          <p>告诉我们你的练习强度、常穿鞋型与足部习惯，我们会为你在功夫女侠与功夫袜的系列中匹配两到三款方向，并附上清洗养护提醒。</p>
+        </div>
+        <div>
+          <a class="btn btn-primary" href="#lineup" id="copyLink">复制本页链接</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>功夫女侠与功夫袜</h4>
+        <p style="font-size:.9rem;margin:0">以女侠风格为形，以分区织造为骨。功夫女侠与功夫袜长期打磨适合练功与日常穿着的功能袜，让每一步都稳而有味。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#craft">织造工艺</a></li>
+          <li><a href="#lineup">功夫袜系列</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#review">功夫袜测评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">搭配预约</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注</h4>
+        <ul>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#lineup">女侠系列</a></li>
+          <li><a href="#craft">工艺档案</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 功夫女侠与功夫袜 · 保留所有权利</span>
+      <span class="foot-links">
+        <a href="#faq">使用说明</a>
+        <a href="#contact">联系我们</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainnav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* 筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var products = document.querySelectorAll('#productGrid .product');
+  var status = document.getElementById('filterStatus');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      products.forEach(function(p){
+        var ok = (f === 'all' || p.dataset.cat === f);
+        p.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      var old = document.getElementById('emptyNote');
+      if(old) old.remove();
+      if(shown === 0){
+        var note = document.createElement('p');
+        note.className = 'empty-note';
+        note.id = 'emptyNote';
+        note.textContent = '该场景下暂无款式，试试其他标签或查看全部。';
+        document.getElementById('productGrid').appendChild(note);
+      }
+      status.textContent = '当前展示 ' + shown + ' 款功夫袜。';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var active = btn.classList.toggle('active');
+      var v = parseInt(n.textContent, 10);
+      n.textContent = active ? v + 1 : v - 1;
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      if(active) showToast('已为这款功夫袜点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      showToast(active ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同伴');
+      }, function(){
+        showToast('复制失败，请手动保存地址');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动保存地址');
+    }
+    document.getElementById('lineup').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "功夫女侠与功夫袜",
+  "url": "https://www.kongfunvxia.com/",
+  "description": "功夫女侠与功夫袜专注女侠风格功能袜的原创设计与分区织造，提供功夫袜定制、功夫袜测评与场景化穿搭建议。",
+  "foundingDate": "2019",
+  "areaServed": "CN",
+  "sameAs": [],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"],
+    "areaServed": "CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "功夫女侠与功夫袜",
+  "url": "https://www.kongfunvxia.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.kongfunvxia.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
