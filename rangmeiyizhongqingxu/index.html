@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mv短片_原创音乐短片制作团队_微电影宣传片</title>
+<meta name="description" content="mv短片创作团队，专注原创音乐短片、微电影与品牌宣传片制作，提供脚本策划、拍摄、后期调色与成片交付一站式服务。">
+<style>
+:root{
+  --ink:#12141c;
+  --ink-soft:#3a3f52;
+  --paper:#f4f5fa;
+  --card:#ffffff;
+  --primary:#4f46e5;
+  --primary-soft:#e8e6ff;
+  --accent:#f0446e;
+  --accent-soft:#ffe6ed;
+  --line:#e0e2ee;
+  --ok:#11a37f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,28,60,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,2.2vw,2.1rem)}
+h3{font-size:clamp(1.1rem,1.3vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,245,250,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(140deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;box-shadow:var(--shadow);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink);line-height:1;
+}
+.site-nav ul{display:flex;gap:.3rem;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--primary-soft);color:var(--primary);outline:none}
+.site-nav a.active{background:var(--primary);color:#fff}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 120% at 85% 0%,#2a2f5e 0%,#161a33 55%,#0f1222 100%);
+  color:#eef0fb;
+  padding:clamp(3rem,7vw,6rem) 0 clamp(3rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 40%;
+  width:70vw;height:70vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(240,68,110,.35),transparent 65%);
+  filter:blur(10px);pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.08em;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;color:#c9cdf5;
+}
+.hero h1{font-size:clamp(2rem,4.2vw,3.2rem);letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:#ff7d9c}
+.hero-desc{color:#c3c8e8;max-width:34rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.78rem 1.5rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--primary),#7c6cf5);color:#fff;box-shadow:0 12px 26px rgba(79,70,229,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(79,70,229,.5)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eef0fb;border-color:rgba(255,255,255,.25)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.btn:focus-visible{outline:3px solid #ff9db4;outline-offset:2px}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#a9afd6}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:0 28px 60px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.14)}
+.hero-play{
+  position:absolute;bottom:1rem;left:1rem;display:flex;align-items:center;gap:.55rem;
+  background:rgba(12,15,30,.72);border:1px solid rgba(255,255,255,.22);border-radius:999px;
+  padding:.5rem .95rem;font-size:.84rem;color:#e9ebfb;backdrop-filter:blur(6px);
+}
+.pulse{width:9px;height:9px;border-radius:50%;background:#ff5777;box-shadow:0 0 0 0 rgba(255,87,119,.7);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(255,87,119,0)}100%{box-shadow:0 0 0 0 rgba(255,87,119,0)}}
+
+/* 通用板块 */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.section-head{max-width:46rem;margin-bottom:clamp(1.6rem,3vw,2.4rem)}
+.kicker{color:var(--primary);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.section-head p{color:var(--ink-soft)}
+
+/* 服务流程 */
+.process-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.process-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;overflow:hidden;
+}
+.process-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9c6ff}
+.process-card::before{
+  content:"";position:absolute;inset:0 auto auto 0;width:100%;height:4px;
+  background:linear-gradient(90deg,var(--primary),var(--accent));opacity:.85;
+}
+.step-no{font-size:.78rem;font-weight:800;color:var(--primary);letter-spacing:.1em}
+.process-card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+
+/* 作品筛选 */
+.work{
+  background:linear-gradient(180deg,#141830,#1b2040 60%,#141830);
+  color:#eef0fb;
+}
+.work .section-head p{color:#b6bde4}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.filter-btn{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#dfe3fa;
+  padding:.45rem 1.05rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{background:rgba(255,255,255,.18)}
+.filter-btn.active{background:#fff;color:#1b2040;font-weight:700;border-color:#fff}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.work-card{
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s,background .2s;
+}
+.work-card:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.09)}
+.work-card img{aspect-ratio:16/10;object-fit:cover}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.work-tag{font-size:.76rem;color:#ff9db4;letter-spacing:.1em;font-weight:700}
+.work-body h3{font-size:1.08rem;margin:0}
+.work-body p{font-size:.9rem;color:#b6bde4;margin:0}
+.work-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:.9rem;font-size:.85rem;color:#9aa2cf}
+.like-btn{
+  background:transparent;border:1px solid rgba(255,255,255,.22);color:#dfe3fa;border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.like-btn:hover{border-color:#ff9db4;color:#ff9db4}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.no-result{display:none;padding:2rem;text-align:center;color:#b6bde4;border:1px dashed rgba(255,255,255,.25);border-radius:var(--radius)}
+
+/* 团队 / 人物 */
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.team-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:box-shadow .2s,transform .2s;
+}
+.team-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.team-card img{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.team-card h3{margin:0 0 .15rem;font-size:1.05rem}
+.team-role{font-size:.8rem;color:var(--primary);font-weight:700;letter-spacing:.06em}
+.team-card p{font-size:.9rem;color:var(--ink-soft);margin:.5rem 0 0}
+
+/* 资讯 */
+.news-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.news-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  display:flex;flex-direction:column;gap:.55rem;transition:border-color .2s,box-shadow .2s;
+}
+.news-card:hover{border-color:#c9c6ff;box-shadow:var(--shadow)}
+.news-date{font-size:.8rem;color:#8b90ad;letter-spacing:.05em}
+.news-card h3{font-size:1.06rem;margin:0}
+.news-card p{font-size:.92rem;color:var(--ink-soft);margin:0}
+.news-more{margin-top:.6rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.mini-btn{
+  background:var(--primary-soft);color:var(--primary);border:1px solid #cfcbff;border-radius:999px;
+  padding:.3rem .85rem;font-size:.82rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{background:var(--primary);color:#fff;border-color:var(--primary)}
+.mini-btn.saved{background:var(--ok);border-color:var(--ok);color:#fff}
+
+/* FAQ */
+.faq{max-width:52rem;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--primary)}
+.faq-q .ico{font-size:1.2rem;color:var(--primary);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{padding-bottom:1.1rem}
+.faq-a p{color:var(--ink-soft);font-size:.94rem;margin:0}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#251f66,#4f46e5 55%,#8a4bd6);
+  color:#fff;border-radius:26px;padding:clamp(2rem,4vw,3.2rem);text-align:center;
+  box-shadow:0 24px 50px rgba(79,70,229,.35);
+}
+.cta h2{color:#fff}
+.cta p{color:#d9d7ff;max-width:40rem;margin:0 auto 1.5rem}
+.cta .btn-primary{background:#fff;color:#3b34b8;box-shadow:0 12px 26px rgba(0,0,0,.2)}
+.cta .btn-primary:hover{background:#f2f1ff}
+.cta-note{margin-top:1rem;font-size:.85rem;color:#c3c0ff}
+
+/* 页脚 */
+footer{background:#12152a;color:#b9bfe0;padding:3rem 0 2rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.05em}
+footer a:hover{color:#fff}
+footer li{margin-bottom:.4rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8a91b8;
+}
+
+/* 回到顶部 & Toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 12px 24px rgba(79,70,229,.4);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#3d35c9;transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:90;
+  background:#12152a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 14px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:rgba(244,245,250,.98);
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.6rem .8rem;border-radius:10px}
+  .hero{padding-top:2.2rem}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">MV</span>
+      <span>mv短片</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#team">创作团队</a></li>
+        <li><a href="#news">影像动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约沟通</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">◆ 原创影像工作室 · 2026 年档期开放</span>
+        <h1>让每一种情绪，都拥有一支 <em>mv短片</em></h1>
+        <p class="hero-desc">我们是一支专注 mv短片 创作的影像团队，从歌曲意象拆解、分镜脚本到实景拍摄与后期调色，为客户把旋律、故事与画面缝合成完整作品。无论是独立音乐人的单曲视觉、品牌音乐宣传短片，还是个人纪念影像，都能在这里找到合适的表达方式。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">查看精选 mv短片</a>
+          <a href="#contact" class="btn btn-ghost">预约拍摄沟通</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>460+</strong><span>已交付 mv短片作品</span></div>
+          <div><strong>12 天</strong><span>常规项目制作周期</span></div>
+          <div><strong>96%</strong><span>客户二次合作率</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=70" alt="mv短片拍摄现场，摄影机与灯光布置中的音乐短片创作画面" width="900" height="600" loading="eager">
+        <figcaption class="hero-play"><span class="pulse"></span>正在拍摄 · 单曲 mv短片 实景</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Process</span>
+        <h2>四步完成一支 mv短片</h2>
+        <p>每支 mv短片 都从一次深度沟通开始。我们把音乐里的情绪颗粒放大成可视的画面语言，并在预算、周期与创意之间找到清晰可行的落点。</p>
+      </div>
+      <div class="process-grid">
+        <article class="process-card">
+          <span class="step-no">01 / 意象拆解</span>
+          <h3>歌词与旋律的视觉化</h3>
+          <p>与创作者一起梳理歌曲结构，把主歌、副歌的情绪起伏转换成场景、色调与节奏线索，输出一份可执行的创意方向说明。</p>
+        </article>
+        <article class="process-card">
+          <span class="step-no">02 / 分镜脚本</span>
+          <h3>脚本与分镜的落地</h3>
+          <p>确定 mv短片 的叙事方式：叙事型、氛围型或舞蹈型。同步完成场景勘察、演员沟通、道具清单与拍摄日程表。</p>
+        </article>
+        <article class="process-card">
+          <span class="step-no">03 / 实景拍摄</span>
+          <h3>摄影师与灯光的配合</h3>
+          <p>小组制拍摄，多机位与稳定器机动切换。现场同步监听原声，确保 mv短片 的表演与节拍严格对齐。</p>
+        </article>
+        <article class="process-card">
+          <span class="step-no">04 / 后期交付</span>
+          <h3>剪辑、调色与声音</h3>
+          <p>粗剪确定节奏，精剪贴合乐句，统一色板后输出竖屏与横屏双版本 mv短片，并交付未压缩母版与传播尺寸。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="works">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Selected Works</span>
+        <h2>精选 mv短片 作品</h2>
+        <p>按类型筛选，看看不同气质的 mv短片 如何被完成。点击作品旁的喜欢按钮，为你中意的画面留个记号。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品类型筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="music">音乐单曲</button>
+        <button class="filter-btn" data-filter="brand">品牌影像</button>
+        <button class="filter-btn" data-filter="dance">舞蹈现场</button>
+        <button class="filter-btn" data-filter="story">叙事短片</button>
+      </div>
+      <div class="work-grid" id="workGrid">
+        <article class="work-card" data-type="music">
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=70" alt="单曲 mv短片 使用舞台灯光与烟雾营造的现场演唱画面" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">音乐单曲</span>
+            <h3>《雨季来信》</h3>
+            <p>为独立民谣单曲制作的 mv短片，用一段反复出现的雨窗与信件串联三段回忆。</p>
+            <div class="work-meta">
+              <span>3 分 42 秒 · 实景拍摄</span>
+              <button class="like-btn" data-likes="128">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-type="brand">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="品牌 mv短片 拍摄中的相机与镜头器材特写" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">品牌影像</span>
+            <h3>《声音的形状》</h3>
+            <p>耳机品牌年度 mv短片，以声波可视化为主线，呈现产品在通勤与深夜两种场景中的陪伴感。</p>
+            <div class="work-meta">
+              <span>1 分 30 秒 · 品牌定制</span>
+              <button class="like-btn" data-likes="96">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-type="dance">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=70" alt="舞蹈团队在 mv短片 中完成群舞镜头的瞬间" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">舞蹈现场</span>
+            <h3>《潮汐步频》</h3>
+            <p>六人舞团录制的群像 mv短片，采用长镜头跟随与慢门叠加，保留身体的呼吸感。</p>
+            <div class="work-meta">
+              <span>4 分 05 秒 · 一镜到底</span>
+              <button class="like-btn" data-likes="54">♡ <span>54</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-type="story">
+          <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=800&q=70" alt="叙事型 mv短片 中街角灯光下的人物剪影" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">叙事短片</span>
+            <h3>《第七个夏天》</h3>
+            <p>以成长为主题的 mv短片，用同一座天桥的四季变化，讲述两个人七年间的错身与重逢。</p>
+            <div class="work-meta">
+              <span>5 分 18 秒 · 多场景</span>
+              <button class="like-btn" data-likes="211">♡ <span>211</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-type="music">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=70" alt="乐队在录音室内录制 mv短片 的现场环境" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">音乐单曲</span>
+            <h3>《霓虹档案》</h3>
+            <p>电子乐单曲的 mv短片，在夜间城市取景结合胶片颗粒质感，呈现冷静又冲动的夜行情绪。</p>
+            <div class="work-meta">
+              <span>3 分 20 秒 · 夜景拍摄</span>
+              <button class="like-btn" data-likes="77">♡ <span>77</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-type="brand">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="品牌 mv短片 中模特走过光影斑驳的城市街道" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">品牌影像</span>
+            <h3>《一路有光》</h3>
+            <p>出行品牌主题 mv短片，以一段城市漫游替代传统广告叙述，让产品自然出现在行走途中。</p>
+            <div class="work-meta">
+              <span>2 分 10 秒 · 城市漫游</span>
+              <button class="like-btn" data-likes="63">♡ <span>63</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">该分类下的 mv短片 作品正在整理中，可切换其他类型查看。</p>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Team</span>
+        <h2>让 mv短片 成立的几个人</h2>
+        <p>一支 mv短片 的完成依赖导演、摄影、剪辑与声音的紧密配合。以下成员长期参与我们的项目，也欢迎外部创作者加入合作。</p>
+      </div>
+      <div class="team-grid">
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="mv短片 导演兼创意总监林知远的人像照片" loading="lazy" width="200" height="200">
+          <div>
+            <h3>林知远</h3>
+            <span class="team-role">导演 / 创意总监</span>
+            <p>擅长从歌词中提取叙事支点，主导过三十余支 mv短片 的创意方向，偏爱自然光与长镜头表达。</p>
+          </div>
+        </article>
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="mv短片 摄影指导陈屿手持稳定器的工作照" loading="lazy" width="200" height="200">
+          <div>
+            <h3>陈屿</h3>
+            <span class="team-role">摄影指导</span>
+            <p>负责 mv短片 的镜头语言设计与灯光方案，熟悉夜景、雨戏与高速摄影的现场调度。</p>
+          </div>
+        </article>
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=70" alt="mv短片 剪辑与调色师苏晚坐在工作台前的照片" loading="lazy" width="200" height="200">
+          <div>
+            <h3>苏晚</h3>
+            <span class="team-role">剪辑 / 调色</span>
+            <p>把 mv短片 的节奏贴合到每个乐句上，建立统一色板，确保横竖屏版本都保持一致的视觉气质。</p>
+          </div>
+        </article>
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="mv短片 声音设计师周衍在监听设备旁工作的照片" loading="lazy" width="200" height="200">
+          <div>
+            <h3>周衍</h3>
+            <span class="team-role">声音设计</span>
+            <p>负责 mv短片 的现场录音与混音，让环境声、人声与原曲之间保持恰当的层次关系。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2>mv短片 影像动态</h2>
+        <p>关于创作方法、设备选择与项目进展的记录。收藏你感兴趣的条目，方便之后回看。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-card">
+          <span class="news-date">2026 / 12 / 18</span>
+          <h3>竖屏 mv短片 为什么越来越常见</h3>
+          <p>音乐播放器的竖屏界面改变了观看习惯，我们复盘了近一年交付的 mv短片 项目，竖屏构图在近景情绪表达上的优势正在变得明显。</p>
+          <div class="news-more">
+            <button class="mini-btn" data-save="news1">☆ 收藏</button>
+            <button class="mini-btn" data-copy="https://example.com/mv-short-film#news">复制链接</button>
+          </div>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 / 12 / 05</span>
+          <h3>一支 mv短片 的灯光预算怎么分配</h3>
+          <p>很多初次合作的音乐人不知道该把预算放在哪里。我们把 mv短片 的成本拆成场景、人员、器材与后期四块，给出常见比例参考。</p>
+          <div class="news-more">
+            <button class="mini-btn" data-save="news2">☆ 收藏</button>
+            <button class="mini-btn" data-copy="https://example.com/mv-short-film#news">复制链接</button>
+          </div>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 / 11 / 21</span>
+          <h3>雨戏拍摄：三支 mv短片 的经验</h3>
+          <p>下雨的戏份最考验现场配合。我们整理了从防水罩、地面反射到灯光穿透率的做法，让 mv短片 中的雨真正成为画面的一部分。</p>
+          <div class="news-more">
+            <button class="mini-btn" data-save="news3">☆ 收藏</button>
+            <button class="mini-btn" data-copy="https://example.com/mv-short-film#news">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>报价与拍摄常见问题</h2>
+        <p>关于 mv短片 的合作方式与交付内容，这里汇总了被问到最多的几个问题。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q">一支 mv短片 的制作周期需要多久？<span class="ico">+</span></button>
+          <div class="faq-a"><p>常规实景拍摄的 mv短片 从确认脚本到交付成片约 10 至 15 天。若涉及夜间外景、多场地转场或特效合成，时间会相应延长，我们会在方案确认阶段给出明确的日程表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">我只是独立音乐人，预算有限可以做 mv短片 吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以。我们提供轻量方案：单场景、双机位、精简灯光的 mv短片 制作，重点放在情绪调度与后期剪辑节奏上。预算范围了解清楚后，我们会优先保证画面质感而不是堆砌器材。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">mv短片 的成片会交付哪些格式？<span class="ico">+</span></button>
+          <div class="faq-a"><p>交付内容包括横屏与竖屏两个版本的 mv短片、无字幕干净版、可直接上传平台的高码率文件，以及用于投放的压缩版本。如需要，也可提供分镜素材与调色 LUT。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">可以只委托拍摄，后期我们自己完成吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以按环节拆分合作。你可以只委托 mv短片 的拍摄执行，我们提供素材交接与场记清单；也可以只委托剪辑与调色，按原曲节奏完成成片。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <span class="kicker" style="color:#d9d7ff">Let's Make It</span>
+        <h2>下一支 mv短片，从这里开始</h2>
+        <p>告诉我你的歌曲、想要的情绪和大致档期，我们会在两个工作日内回复一份初步创意方向与预算区间，帮你判断这支 mv短片 是否值得现在启动。</p>
+        <a href="mailto:hello@mv-short-film.cn" class="btn btn-primary">发送项目需求</a>
+        <p class="cta-note">工作日 10:00 — 19:00 在线沟通 · 支持线上会议与线下面谈</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>mv短片 影像工作室</h4>
+        <p style="font-size:.9rem;max-width:22rem">专注 mv短片 的策划与制作，服务独立音乐人、品牌方与个人创作者，用画面延展每一段旋律。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#works">精选作品</a></li>
+          <li><a href="#team">创作团队</a></li>
+          <li><a href="#news">影像动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@mv-short-film.cn</li>
+          <li>合作咨询：010-8888 8888</li>
+          <li>地址：北京市朝阳区望京影像园 3 号楼</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 mv短片 影像工作室 · 保留所有权利</span>
+      <span>原创 mv短片 制作 · 音乐短片 · 品牌影像</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"mv短片 影像工作室",
+  "alternateName":"mv短片",
+  "url":"https://example.com/mv-short-film",
+  "description":"专注 mv短片 创作，提供音乐短片、品牌影像与叙事短片的一站式制作服务。",
+  "foundingDate":"2019",
+  "email":"hello@mv-short-film.cn",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"北京市",
+    "addressRegion":"朝阳区",
+    "addressCountry":"CN"
+  },
+  "sameAs":["https://example.com/mv-short-film"]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰';
+      }
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  // 作品筛选
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var cards=document.querySelectorAll('.work-card');
+  var noResult=document.getElementById('noResult');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var f=btn.dataset.filter;
+      var visible=0;
+      cards.forEach(function(card){
+        var match=(f==='all'||card.dataset.type===f);
+        card.style.display=match?'':'none';
+        if(match)visible++;
+      });
+      noResult.style.display=visible?'none':'block';
+      showToast(visible?'已筛选出 '+visible+' 支 mv短片':'暂无匹配的 mv短片');
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.likes,10);
+      var liked=btn.classList.toggle('liked');
+      if(liked){
+        span.textContent=base+1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已为这支 mv短片 点赞');
+      }else{
+        span.textContent=base;
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消点赞');
+      }
+    });
+    btn.setAttribute('aria-pressed','false');
+  });
+
+  // 收藏
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏这篇 mv短片 资讯':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=btn.dataset.copy;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){showToast('链接已复制到剪贴板');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=text;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0';
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+    // 导航高亮
+    var sections=document.querySelectorAll('section[id]');
+    var current='top';
+    sections.forEach(function(s){
+      if(window.scrollY>=s.offsetTop-160) current=s.id;
+    });
+    document.querySelectorAll('.site-nav a').forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
